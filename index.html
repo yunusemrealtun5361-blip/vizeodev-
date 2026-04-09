@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vize Ödevi - Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Portfolyom</div>
+        <ul class="menu">
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#yetenekler">Yetenekler</a></li>
+            <li><a href="#projeler">Projeler</a></li>
+        </ul>
+        <button id="temaButonu">Gece Modu</button>
+    </header>
+
+    <section id="hakkimda">
+        <img src="vesikalik.jpg" alt="resmim" id="benim-resim">
+        <h1>Merhaba, ben <span id="yazan-yazi"></span></h1>
+        <p class="biyografi">Gümüşhane Üniversitesi Bilgisayar Programcılığı 1. sınıf öğrencisiyim. Sade ve öz
+            tasarımları severim, hedefim yazılım sektöründe kendimi geliştirmek.</p>
+    </section>
+
+    <section id="yetenekler">
+        <h2>Eğitim ve Yetenekler</h2>
+        <div class="kutu-yan-yana">
+            <div class="okul">
+                <p><strong>Bölüm:</strong> Bilgisayar Programcılığı</p>
+                <p><strong>Dersler:</strong> İnternet Programcılığı 1, Algoritma, Veritabanı.</p>
+            </div>
+            <div class="yetenekler">
+                <p>HTML</p>
+                <div class="bar-dis">
+                    <div class="bar-ic html-bar"></div>
+                </div>
+                <p>CSS</p>
+                <div class="bar-dis">
+                    <div class="bar-ic css-bar"></div>
+                </div>
+                <p>JavaScript</p>
+                <div class="bar-dis">
+                    <div class="bar-ic js-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projeler">
+        <h2>Projelerim</h2>
+        <div class="filtre-butonlari">
+            <button class="filtre-btn aktif" onclick="kategoriFiltrele('hepsi')">Hepsi</button>
+            <button class="filtre-btn" onclick="kategoriFiltrele('web')">Web</button>
+            <button class="filtre-btn" onclick="kategoriFiltrele('mobil')">Mobil</button>
+        </div>
+        <div class="proje-konteyner" id="proje-kutusu">
+        </div>
+    </section>
+
+    <section id="iletisim">
+        <h2>Bana Ulaşın</h2>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=seninmailin@gmail.com" target="_blank">E-Posta Gönder</a>
+        <a href="https://github.com/kullaniciadin" target="_blank">Github Profilim</a>
+    </section>
+
+    <footer>
+        <p>2026 - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
